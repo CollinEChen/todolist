@@ -11,17 +11,15 @@ def deletetask(task):
 
 def viewtasks():
     """Return a copy of the current task list."""
-    return list(tasklist)
+    return tasklist
 
 def clearalltasks():
     """Clear all tasks."""
     tasklist.clear()
 
 
-if __name__ == "__main__":
-    # Example usage when running this file directly
-    addtask("complete coding project")
-    addtask("finish comp quiz")
-    print(viewtasks())
+addtask("Buy groceries")
+addtask("Walk the dog")
+
 
 
